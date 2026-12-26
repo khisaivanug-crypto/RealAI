@@ -32,7 +32,7 @@ test("saved business currency is kept when it is a real code", () => {
 test("launcher keeps every existing shop app and only badges real counts", () => {
   assert.deepEqual(
     NAV_ITEMS.map((item) => item.shortLabel),
-    ["Sell", "Money", "Stock", "Orders", "Customers", "Riders", "Suppliers", "Supplies", "Needs OK", "My shop", "Plans", "Talk"],
+    ["Sell", "Money", "Payments", "Stock", "Orders", "Customers", "Riders", "Suppliers", "Supplies", "Needs OK", "My shop", "Plans", "Talk"],
   );
   assert.equal(NAV_ITEMS.find((item) => item.id === "sell")?.href, "/dashboard/storefront#sell");
   assert.equal(badgeForApp("approvals", { approvals: 3, orders: 0, stock: null }), 3);

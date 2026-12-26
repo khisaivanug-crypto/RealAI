@@ -28,6 +28,7 @@ function navLabel(id: string, messages: Awaited<ReturnType<typeof getRequestMess
     today: messages.nav.today,
     sell: messages.nav.sell,
     money: messages.nav.money,
+    payments: "Payments",
     inventory: messages.nav.stockShort,
     orders: messages.nav.orders,
     customers: messages.nav.customers,

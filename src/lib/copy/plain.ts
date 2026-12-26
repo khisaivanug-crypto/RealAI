@@ -19,6 +19,7 @@ export const PLAIN = {
 export const NAV_ITEMS = [
   { id: "sell", label: "Sell", shortLabel: "Sell", href: "/dashboard/storefront#sell", color: "#1E6BFF" },
   { id: "money", label: "Money", shortLabel: "Money", href: "/dashboard/money", color: "#22D3EE" },
+  { id: "payments", label: "Payments", shortLabel: "Payments", href: "/dashboard/payments", color: "#22D3EE" },
   { id: "inventory", label: "My stock", shortLabel: "Stock", href: "/dashboard/inventory", color: "#1E6BFF" },
   { id: "orders", label: "Orders", shortLabel: "Orders", href: "/dashboard/orders", color: "#3B82F6" },
   { id: "customers", label: "Customers", shortLabel: "Customers", href: "/dashboard/customers", color: "#2563EB" },

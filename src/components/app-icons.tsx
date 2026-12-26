@@ -227,6 +227,7 @@ const ICONS: Record<string, (props: IconProps) => ReactNode> = {
   today: TodayIcon,
   sell: SellIcon,
   money: MoneyIcon,
+  payments: MoneyIcon,
   customers: CustomersIcon,
   inventory: StockIcon,
   orders: OrdersIcon,

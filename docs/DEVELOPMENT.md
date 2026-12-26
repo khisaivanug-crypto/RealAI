@@ -122,6 +122,10 @@ Command routing and product matching in this iteration are deterministic rules, 
 
 In Vercel, add the three environment variables above to the Preview and Production environments. Set `NEXT_PUBLIC_SITE_URL` to the exact deployed origin in each environment, then redeploy. Add the matching callback URLs in Supabase Auth URL Configuration.
 
+## Payments
+
+See [PAYMENTS_SETUP.md](./PAYMENTS_SETUP.md) for the new merchant-owned Pesapal checkout. The payment integration requires the server-only `SUPABASE_SECRET_KEY` (or legacy `SUPABASE_SERVICE_ROLE_KEY`) and the already-provisioned `XIAV_PAYMENT_ENCRYPTION_KEY`. Neither key may be exposed through `NEXT_PUBLIC_*`, client components, mobile builds or Git. Apply the payment migrations before deploying the payment routes.
+
 ## Security boundaries
 
 - Do not use user-editable profile metadata to make authorization decisions.
